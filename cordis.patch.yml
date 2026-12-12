@@ -1,0 +1,28 @@
+# dsh-sub-model-precheck 的 Loader 插入行。
+#
+# 改这里就能改行为，不用碰代码：
+#   intercept.mode = off   → 完全不拦截，只留 model_preflight 工具
+#   intercept.mode = auto  → 缓存优先；没有结论时先探一次再放行/短路（默认）
+#   intercept.mode = block → 只认缓存，绝不主动探（零额外延迟，但没结论就不拦）
+#   cache.*TtlMs           → 结论保鲜期，默认 20 分钟（用户口径）
+#   models.<provider>      → 给某个 provider 钉死探针用的模型，覆盖"目录第一个"
+#
+# 注意：配额类失败（QUOTA / ACCOUNT_QUOTA）不吃这里的 failureTtlMs，
+# 而是读订阅插件的 usage/<provider>/open.json 里耗尽窗口的 resetsAt；读不到才退 6 小时。
+- insert:
+    - id: sub-model-precheck
+      name: dsh-sub-model-precheck
+      config:
+        intercept:
+          mode: auto
+          probeOnMiss: true
+          timeoutMs: 6000
+        probe:
+          timeoutMs: 20000
+          catalogTimeoutMs: 8000
+        cache:
+          successTtlMs: 1200000
+          failureTtlMs: 1200000
+        providers: []
+        models: {}
+        exposeRpc: true

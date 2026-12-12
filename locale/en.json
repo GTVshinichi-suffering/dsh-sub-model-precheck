@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "title": "Model preflight",
+    "description": "Check whether subscription-backed models can be called right now, before spending a real request on them. Runs a local check first, then one minimal live probe per model, and blocks a request that a fresh verdict already proved will fail.",
+    "detail": "docs/DETAIL.md"
+  },
+  "tool": {
+    "model_preflight": {
+      "title": "Model preflight",
+      "description": "Probe subscription models for availability"
+    }
+  },
+  "panel": {
+    "title": "Model preflight",
+    "empty": "No verdict yet — run model_preflight to check.",
+    "callable": "Callable",
+    "unavailable": "Unavailable",
+    "unknown": "Unknown",
+    "checkNow": "Check now"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "name": "dsh-sub-model-precheck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Check whether subscription-backed models (ChatGPT/Codex, Claude, Grok, Copilot, Google AI Ultra) can be called right now, before spending a real request on them",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GTVshinichi-suffering/dsh-sub-model-precheck.git"
+  },
+  "homepage": "https://github.com/GTVshinichi-suffering/dsh-sub-model-precheck#readme",
+  "bugs": {
+    "url": "https://github.com/GTVshinichi-suffering/dsh-sub-model-precheck/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "compat.js",
+    "preflight.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "assets",
+    "screenshots.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "llm",
+    "preflight",
+    "rate-limit",
+    "health-check",
+    "subscription",
+    "codex",
+    "grok"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.0",
+    "@deepseek-ai/dsh-llm": "^0.3.0-rc.1",
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}

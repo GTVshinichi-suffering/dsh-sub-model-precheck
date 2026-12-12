@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "title": "模型预检",
+    "description": "在真正调用之前先查明订阅型模型现在能不能调。先做本地体检，再对每个模型发一次最小真探针；若新鲜结论已证明必失败，本次请求会被直接短路，不浪费时间。",
+    "detail": "docs/DETAIL.md"
+  },
+  "tool": {
+    "model_preflight": {
+      "title": "模型预检",
+      "description": "探测订阅模型的可用性"
+    }
+  },
+  "panel": {
+    "title": "模型预检",
+    "empty": "还没有结论 —— 跑一次 model_preflight 即可。",
+    "callable": "可调用",
+    "unavailable": "不可调用",
+    "unknown": "不确定",
+    "checkNow": "立即检查"
+  }
+}

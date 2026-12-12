@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Model preflight">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#12202e"/>
+  <path d="M32 11.5 50 18v13.2c0 9.6-7.1 17.4-18 21.3-10.9-3.9-18-11.7-18-21.3V18z"
+        fill="none" stroke="#3fa9f5" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M18 34.5h6.6l3.2-7.6 4.7 14.2 3.6-8.4 2.4 4.3H46"
+        fill="none" stroke="#5fd39a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="46" cy="37" r="2.2" fill="#5fd39a"/>
+</svg>
