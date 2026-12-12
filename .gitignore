@@ -5,3 +5,5 @@ pnpm-lock.yaml
 Thumbs.db
 # local screenshot/redaction helper (contains a local absolute path)
 assets/_build_screenshots.py
+# 去敏原图，仅本地给 Gemini 当参考图，不进仓库
+_refs/

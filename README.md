@@ -8,8 +8,6 @@ requests are doomed before they start: the provider is overloaded, the rate-limi
 the subscription quota is exhausted, or the login expired. This plugin finds that out first — and
 skips the request instead of waiting for the same failure to arrive the slow way.
 
-![Settings panel](assets/screenshot-1.png)
-
 ## What it does
 
 **A status light in the composer.** When the selected model belongs to a subscription provider, a
