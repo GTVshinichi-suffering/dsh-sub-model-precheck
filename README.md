@@ -49,11 +49,10 @@ Every result states how old it is. Nothing is capped above 7 days.
 
 ## Install
 
-```sh
-dsh plugin add dsh-sub-model-precheck
-```
+Not published to npm yet, so install it from a checkout:
 
-Or install from this directory: **Plugins → Add plugin**, pointing at the repository folder.
+1. `git clone https://github.com/GTVshinichi-suffering/dsh-sub-model-precheck.git`
+2. **Plugins → Add plugin** in DSH, and point at the cloned folder.
 
 Requires DSH `^0.3.0-rc.1` and `dsh-plugin-subscriptions` for the providers themselves.
 
